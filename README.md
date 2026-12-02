@@ -66,3 +66,19 @@ Implements two fundamental graph traversal algorithms for visiting all reachable
 The practical represents a graph using an adjacency list and maintains a visited set to ensure that each vertex is processed only once, including when the graph contains cycles. It explains the difference between traversing directed and undirected graphs and shows how the starting vertex affects the order of traversal.
 
 For a graph with `V` vertices and `E` edges, both BFS and DFS have **O(V + E)** time complexity when an adjacency list is used. Their auxiliary space complexity is **O(V)**. The practical also emphasizes that traversal order can vary depending on the order in which neighboring vertices are stored.
+
+###9th Practical – Implementation of Prim's Algorithm
+
+Prim's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It starts from any vertex and repeatedly selects the minimum-weight edge that connects a visited vertex to an unvisited vertex without forming a cycle. This process continues until all vertices are connected. The main objective is to connect all vertices with the minimum total edge weight. The time complexity of Prim's Algorithm using an adjacency matrix is O(V²), and the space complexity is O(V²). Thus, Prim's Algorithm was successfully implemented to find the Minimum Spanning Tree with minimum total cost.
+
+###10th Practical – Implementation of Kruskal's Algorithm
+
+Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree of a connected, weighted, undirected graph. It works by sorting all the edges in increasing order of their weights and selecting the smallest edge first. An edge is added to the Minimum Spanning Tree only if it does not form a cycle. This process continues until all vertices are connected using V-1 edges. The time complexity of Kruskal's Algorithm is O(E log E), and the space complexity is O(V). Thus, Kruskal's Algorithm was successfully implemented to find the Minimum Spanning Tree by selecting edges with minimum weights without forming cycles.
+
+###11th Practical – Implementation of Floyd-Warshall Algorithm
+
+Floyd-Warshall Algorithm is a dynamic programming algorithm used to find the shortest paths between every pair of vertices in a weighted graph. It uses an adjacency matrix to represent the graph and checks whether using an intermediate vertex provides a shorter path between two vertices. The distance matrix is updated whenever a shorter path is found. It can also handle negative edge weights but cannot handle negative-weight cycles. The time complexity of this algorithm is O(V³), and the space complexity is O(V²). Thus, Floyd-Warshall Algorithm was successfully implemented to calculate the shortest distances between all pairs of vertices in a graph.
+
+###12th Practical – Implementation of Travelling Salesman Problem
+
+The Travelling Salesman Problem (TSP) is an optimization problem in which a salesman has to visit every city exactly once and return to the starting city with minimum travel cost. In the Brute Force method, all possible routes are generated and their total travel costs are calculated. Finally, the route with the minimum cost is selected as the optimal solution. This method helps to find the shortest possible route among all available routes. The time complexity of the Brute Force approach is O(V × (V-1)!), and the space complexity is O(V). Thus, the Travelling Salesman Problem was successfully implemented using the Brute Force method to find the minimum-cost route.
